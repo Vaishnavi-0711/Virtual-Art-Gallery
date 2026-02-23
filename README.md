@@ -1,70 +1,165 @@
-# Getting Started with Create React App
+# Virtual Art Gallery (FSAD-PS16)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, elegant virtual art gallery web application inspired by Google Arts & Culture, featuring museum-like aesthetics with immersive user experiences for exploring art and culture.
 
-## Available Scripts
+## 🎨 Design Philosophy
 
-In the project directory, you can run:
+The interface combines a digital museum experience with an art marketplace, featuring:
+- **Cream/neutral backgrounds** (#f7f3eb) for a gallery-like feel
+- **Clean typography** with generous spacing
+- **Large, prominent artwork visuals** with smooth transitions
+- **Minimalist design** that emphasizes art exploration
+- **Fully responsive** for desktop and mobile devices
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### User Roles
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+1. **Visitor**
+   - Browse art gallery with filtering options
+   - View high-resolution artwork details with cultural context
+   - Take virtual 360° gallery tours
+   - Make purchases
 
-### `npm test`
+2. **Artist**
+   - Dashboard with sales metrics and analytics
+   - Upload and manage artworks
+   - Track views, favorites, and interactions
+   - Monitor sales performance
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+3. **Curator**
+   - Create and manage exhibitions
+   - Add cultural insights and historical context
+   - Organize artwork collections
+   - Highlight featured pieces
 
-### `npm run build`
+4. **Admin**
+   - Manage users, artists, and content
+   - System settings and configurations
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📁 Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+src/
+├── components/
+│   ├── Navbar.jsx          # Sticky navigation with role-based links
+│   ├── HeroSection.jsx     # Homepage hero with featured artwork
+│   ├── ArtworkCard.jsx     # Reusable artwork card with hover effects
+│   ├── Footer.jsx          # Site footer with links
+│   └── Sidebar.jsx         # Dashboard sidebar navigation
+├── pages/
+│   ├── Home.jsx            # Homepage with hero and featured artworks
+│   ├── Gallery.jsx         # Grid-based gallery with filters
+│   ├── ArtworkDetails.jsx  # Detailed artwork view with context
+│   ├── VirtualTour.jsx     # 360° virtual tour interface
+│   ├── ArtistDashboard.jsx # Artist management dashboard
+│   ├── CuratorDashboard.jsx# Curator exhibition management
+│   └── Login.jsx           # Authentication page
+├── App.js                  # Main app with page routing
+└── index.css               # Global styles
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🎯 Key UI Components
 
-### `npm run eject`
+### Homepage
+- **Hero Section**: Large featured artwork with call-to-action
+- **Featured Artworks Grid**: Curated masterpieces
+- **CTA Section**: Virtual tour promotion
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Gallery Page
+- **Filter System**: Browse by art movement/category
+- **Grid Layout**: Responsive artwork cards
+- **Hover Effects**: Smooth transitions and elevation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Artwork Detail View
+- **High-Resolution Display**: Prominent artwork showcase
+- **Cultural Context**: Historical information and artist details
+- **Related Works**: Discover similar artworks
+- **Purchase Option**: Add to cart functionality
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Virtual Tour
+- **360° Viewer**: Immersive gallery walkthrough
+- **Navigation Controls**: Room-to-room navigation
+- **Gallery Selection**: Multiple exhibition spaces
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Dashboards
+- **Metrics Cards**: Visual statistics and analytics
+- **Side Navigation**: Role-based menu items
+- **Data Tables**: Artwork and exhibition management
+- **Action Buttons**: Quick access to key functions
 
-## Learn More
+## 🎨 Design System
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Colors
+- **Background**: #f7f3eb (Cream)
+- **Primary Text**: #333333 (Dark Gray)
+- **Secondary Text**: #666666, #888888
+- **Accent**: #333333 (Black)
+- **White**: #ffffff
+- **Borders**: #e8e4dc, #d4d4d4
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Typography
+- **Font Family**: "Segoe UI", Arial, sans-serif
+- **Headings**: 400-500 weight, 1-2px letter-spacing
+- **Body**: 16px, 1.6 line-height
 
-### Code Splitting
+### Spacing
+- **Generous padding**: 2-5rem sections
+- **Grid gaps**: 2-2.5rem
+- **Card padding**: 1.5-2rem
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Interactions
+- **Hover Effects**: translateY(-5px to -8px)
+- **Transitions**: 0.3-0.4s ease
+- **Box Shadows**: Subtle elevation on hover
+- **Smooth Scrolling**: Enabled globally
 
-### Analyzing the Bundle Size
+## 🛠️ Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+# Install dependencies
+npm install
 
-### Making a Progressive Web App
+# Start development server
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+# Build for production
+npm run build
+```
 
-### Advanced Configuration
+## 📱 Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- **Desktop**: Full grid layouts, side navigation
+- **Tablet**: Adjusted grid columns, maintained spacing
+- **Mobile**: Single column layouts, hamburger menu, stacked elements
 
-### Deployment
+## 🎭 Demo Navigation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+A fixed bottom navigation panel is included for easy page switching during development/demo:
+- Home
+- Gallery
+- Artwork Detail
+- Virtual Tour
+- Artist Dashboard
+- Curator Dashboard
+- Login
 
-### `npm run build` fails to minify
+## 🔮 Future Enhancements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- React Router for proper routing
+- Backend API integration
+- Real image uploads and storage
+- Payment gateway integration
+- 360° tour implementation with Three.js
+- Advanced search and filtering
+- User authentication system
+- Shopping cart functionality
+- Admin dashboard
+
+## 📄 License
+
+This project is part of FSAD-PS16 coursework.
+
+---
+
+**Built with React** | Inspired by Google Arts & Culture
