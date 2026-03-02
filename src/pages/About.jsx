@@ -1,12 +1,18 @@
 import React from 'react';
+import BackButton from '../components/BackButton';
 import './About.css';
 
-const About = () => {
+const About = ({ onNavigate }) => {
   return (
     <div className="about-page">
+      <BackButton onNavigate={onNavigate} targetPage="home" label="Back to Home" />
       <div className="about-header">
         <h1>About Virtual Art Gallery</h1>
         <p>Bringing art and culture to everyone, everywhere</p>
+      </div>
+
+      <div className="about-hero">
+        <img src="https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?w=1200" alt="Art Gallery" className="hero-image" />
       </div>
 
       <div className="about-content">

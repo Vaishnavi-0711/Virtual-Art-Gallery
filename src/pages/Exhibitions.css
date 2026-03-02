@@ -24,6 +24,68 @@
   letter-spacing: 0.5px;
 }
 
+.filters-container {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.filter-group {
+  margin-bottom: 1.5rem;
+}
+
+.filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.filter-btn {
+  padding: 0.6rem 1.2rem;
+  background-color: #ffffff;
+  color: #666666;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.filter-btn:hover {
+  border-color: #333333;
+  color: #333333;
+}
+
+.filter-btn.active {
+  background-color: #333333;
+  color: #ffffff;
+  border-color: #333333;
+}
+
 .exhibitions-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
@@ -42,14 +104,86 @@
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
 }
 
+.exhibition-image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
 .exhibition-image {
   width: 100%;
   height: 250px;
   object-fit: cover;
 }
 
+.exhibition-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.exhibition-card:hover .exhibition-overlay {
+  opacity: 1;
+}
+
+.cart-btn,
+.buy-btn {
+  padding: 0.8rem 2rem;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.cart-btn {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.cart-btn:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.buy-btn {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+.buy-btn:hover {
+  background-color: #555555;
+  transform: translateY(-2px);
+}
+
 .exhibition-content {
   padding: 2rem;
+}
+
+.exhibition-tags {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  padding: 0.3rem 0.8rem;
+  background-color: #f0f0f0;
+  color: #666666;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  letter-spacing: 0.3px;
 }
 
 .exhibition-content h3 {

@@ -6,8 +6,8 @@ import './Home.css';
 const Home = ({ onNavigate }) => {
   const featuredArtworks = [
     { id: 1, title: 'Starry Night', artist: 'Vincent van Gogh', price: 5000, image: 'https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800' },
-    { id: 2, title: 'The Persistence of Memory', artist: 'Salvador Dalí', price: 4500, image: 'https://images.unsplash.com/photo-1578926078164-61a39d3a4f4e?w=800' },
-    { id: 3, title: 'Girl with a Pearl Earring', artist: 'Johannes Vermeer', price: 6000, image: 'https://images.unsplash.com/photo-1577083552431-6e5fd01988ec?w=800' },
+    { id: 2, title: 'The Persistence of Memory', artist: 'Salvador Dalí', price: 4500, image: 'https://images.unsplash.com/photo-1509023464722-18d996393ca8?w=800' },
+    { id: 3, title: 'Girl with a Pearl Earring', artist: 'Johannes Vermeer', price: 6000, image: 'https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=800' },
     { id: 4, title: 'The Great Wave', artist: 'Katsushika Hokusai', price: 3500, image: 'https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=800' },
   ];
 
@@ -22,7 +22,7 @@ const Home = ({ onNavigate }) => {
         </div>
         <div className="artwork-grid">
           {featuredArtworks.map(artwork => (
-            <ArtworkCard key={artwork.id} {...artwork} />
+            <ArtworkCard key={artwork.id} {...artwork} onNavigate={onNavigate} />
           ))}
         </div>
       </section>

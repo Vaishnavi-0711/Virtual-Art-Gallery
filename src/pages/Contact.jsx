@@ -1,9 +1,11 @@
 import React from 'react';
+import BackButton from '../components/BackButton';
 import './Contact.css';
 
-const Contact = () => {
+const Contact = ({ onNavigate }) => {
   return (
     <div className="contact-page">
+      <BackButton onNavigate={onNavigate} targetPage="home" label="Back to Home" />
       <div className="contact-header">
         <h1>Contact Us</h1>
         <p>We'd love to hear from you</p>
@@ -11,6 +13,7 @@ const Contact = () => {
 
       <div className="contact-container">
         <div className="contact-info">
+          <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=600" alt="Contact" className="contact-image" />
           <h2>Get In Touch</h2>
           <div className="info-item">
             <h3>Email</h3>

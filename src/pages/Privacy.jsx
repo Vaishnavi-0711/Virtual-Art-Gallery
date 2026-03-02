@@ -1,9 +1,11 @@
 import React from 'react';
+import BackButton from '../components/BackButton';
 import './Privacy.css';
 
-const Privacy = () => {
+const Privacy = ({ onNavigate }) => {
   return (
     <div className="privacy-page">
+      <BackButton onNavigate={onNavigate} targetPage="home" label="Back to Home" />
       <div className="privacy-header">
         <h1>Privacy Policy</h1>
         <p>Last updated: January 2024</p>
